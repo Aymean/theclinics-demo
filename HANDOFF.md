@@ -3,7 +3,7 @@ Niche: aesthetic clinic
 Primary language: English (dominant on their real site, which defaults to /en/ with an Arabic /ar/ toggle; site is Gatsby-built, hosted at the-clinics.com)
 Old site: https://the-clinics.com/en/ (live, but built on legacy/heavy tech per CSV badness flag)
 New demo (local): demos-theclinics/index.html
-GitHub repo: https://github.com/Aymean/theclinics-demo (push pending confirmation — see report)
+GitHub repo: https://github.com/Aymean/theclinics-demo
 Intended live URL: https://theclinics.zaylogear.com/
 Real WhatsApp: +966591322042 (verified via the live wa.me/api.whatsapp.com link embedded on their own homepage, doctors, about and departments pages — NOT the same as their main phone line)
 Real phone: +966114651919 (this is their landline/reception number — 011 Riyadh area code, cannot receive WhatsApp, kept separate from the verified WhatsApp number above)
